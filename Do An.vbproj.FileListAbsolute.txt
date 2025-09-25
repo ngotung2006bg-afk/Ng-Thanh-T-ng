@@ -1,0 +1,19 @@
+C:\Users\Admin\OneDrive\Desktop\Do An\Do An\obj\Debug\Do An.vbproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Desktop\Do An\Do An\obj\Debug\Do An.vbproj.GenerateResource.cache
+C:\Users\Admin\OneDrive\Desktop\Do An\Do An\obj\Debug\Do An.vbproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\Do An\Do An\obj\Debug\DoAn.HoaDonForm.resources
+C:\Users\Admin\OneDrive\Desktop\Do An\Do An\obj\Debug\DoAn.HoaDonListForm.resources
+C:\Users\Admin\OneDrive\Desktop\Do An\Do An\obj\Debug\DoAn.KhachHangForm.resources
+C:\Users\Admin\OneDrive\Desktop\Do An\Do An\obj\Debug\DoAn.LoginForm.resources
+C:\Users\Admin\OneDrive\Desktop\Do An\Do An\obj\Debug\DoAn.MainForm.resources
+C:\Users\Admin\OneDrive\Desktop\Do An\Do An\obj\Debug\DoAn.Resources.resources
+C:\Users\Admin\OneDrive\Desktop\Do An\Do An\obj\Debug\DoAn.PhieuNhapForm.resources
+C:\Users\Admin\OneDrive\Desktop\Do An\Do An\obj\Debug\DoAn.SanPhamForm.resources
+C:\Users\Admin\OneDrive\Desktop\Do An\Do An\bin\Debug\Do An.exe.config
+C:\Users\Admin\OneDrive\Desktop\Do An\Do An\bin\Debug\Do An.exe
+C:\Users\Admin\OneDrive\Desktop\Do An\Do An\bin\Debug\Do An.pdb
+C:\Users\Admin\OneDrive\Desktop\Do An\Do An\bin\Debug\Do An.xml
+C:\Users\Admin\OneDrive\Desktop\Do An\Do An\obj\Debug\DoAn.DanhMucForm.resources
+C:\Users\Admin\OneDrive\Desktop\Do An\Do An\obj\Debug\Do An.exe
+C:\Users\Admin\OneDrive\Desktop\Do An\Do An\obj\Debug\Do An.xml
+C:\Users\Admin\OneDrive\Desktop\Do An\Do An\obj\Debug\Do An.pdb
